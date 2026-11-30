@@ -15,12 +15,40 @@ completas. Agradecemos los reportes responsables.
 mesa de ayuda.**
 
 Escribe a **[ciberseguridad@digital.gob.cl](mailto:ciberseguridad@digital.gob.cl?subject=GestorDoc%3A%20Reporte%20de%20vulnerabilidad)** con el asunto
-`GestorDoc: Reporte de vulnerabilidad` e incluye:
+indicado abajo. Copia la plantilla en el cuerpo del correo y complétala.
 
-- Descripción de la vulnerabilidad y su impacto posible.
-- Componente afectado (por ejemplo, gateway, microservicio o frontend) y versión o commit.
-- Pasos para reproducirla o una prueba de concepto.
-- Si quieres, cómo te gustaría aparecer en los agradecimientos.
+**Asunto:**
+
+```text
+GestorDoc: Reporte de vulnerabilidad
+```
+
+**Cuerpo del correo:**
+
+```text
+Reporte de vulnerabilidad en GestorDoc
+
+Nombre y contacto:
+Institución u organización (opcional):
+
+Resumen de la vulnerabilidad:
+
+Componente afectado (gateway, microservicio, frontend u otro):
+Versión, rama o commit:
+
+Impacto posible (qué podría hacer un atacante):
+
+Pasos para reproducirla:
+1.
+2.
+3.
+
+Prueba de concepto, registros o capturas (adjuntar si aplica):
+
+Severidad estimada (baja, media, alta o crítica):
+
+¿Deseas aparecer en los agradecimientos? (sí/no, y con qué nombre):
+```
 
 ## Qué puedes esperar
 
