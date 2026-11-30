@@ -1,4 +1,4 @@
-# GestorDoc — Gestor Documental del Estado
+# GestorDoc: Gestor Documental del Estado
 
 ![Estado: alfa experimental](https://img.shields.io/badge/estado-alfa%20experimental-orange)
 ![Licencia: AGPL-3.0](https://img.shields.io/badge/licencia-AGPL--3.0-blue)
