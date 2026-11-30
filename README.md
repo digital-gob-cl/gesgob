@@ -52,8 +52,10 @@ Necesidad o uso previsto:
 
 ### 2. Acceder al código durante el piloto
 
-Durante el piloto el código fuente se comparte **a pedido**. Cuando aprobemos tu solicitud,
-agregaremos tu cuenta de GitHub con acceso de lectura al repositorio del código.
+Durante el piloto el código fuente se comparte **a pedido**. Responderemos tu solicitud en un
+plazo máximo de **3 días hábiles** desde que ingreses el ticket. Si la aprobamos, agregaremos tu
+cuenta de GitHub con acceso de lectura al repositorio del código. GitHub te enviará una invitación
+por correo: acéptala dentro de 7 días, porque después vence.
 
 [Abrir el formulario de solicitud](https://gobdigitalcl.freshdesk.com/support/tickets/new?tipo=requerimiento)
 
