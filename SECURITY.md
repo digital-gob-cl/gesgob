@@ -11,7 +11,8 @@ completas. Agradecemos los reportes responsables.
 
 ## Cómo reportar una vulnerabilidad
 
-**No reportes vulnerabilidades en issues, pull requests ni discusiones públicas.**
+**No reportes vulnerabilidades en issues, pull requests, discusiones públicas ni en tickets de la
+mesa de ayuda.**
 
 Escribe a **[ciberseguridad@digital.gob.cl](mailto:ciberseguridad@digital.gob.cl?subject=GestorDoc%3A%20Reporte%20de%20vulnerabilidad)** con el asunto
 `GestorDoc: Reporte de vulnerabilidad` e incluye:

@@ -24,6 +24,7 @@ con tu correo institucional. Completa el formulario así:
 | Rut de Solicitante | Tu RUT |
 | Tipo de Institución | El que corresponda a tu institución |
 | Producto/Plataforma | **GestorDoc** |
+| Motivo de la Solicitud | **Sumarse al piloto** o **Acceso al código**, según tu solicitud |
 | Tipo de Ticket | **Solicitud o Requerimiento** |
 | Asunto | Copia el recuadro **Asunto** de la solicitud que corresponda |
 | Descripción | Copia el recuadro **Descripción** y completa los datos (máximo 350 caracteres) |
@@ -31,6 +32,8 @@ con tu correo institucional. Completa el formulario así:
 ### 1. Sumarse al piloto
 
 [Abrir el formulario de solicitud](https://gobdigitalcl.freshdesk.com/support/tickets/new?tipo=requerimiento)
+
+**Motivo de la Solicitud:** Sumarse al piloto
 
 **Asunto:**
 
@@ -53,6 +56,8 @@ Durante el piloto el código fuente se comparte **a pedido**. Cuando aprobemos t
 agregaremos tu cuenta de GitHub con acceso de lectura al repositorio del código.
 
 [Abrir el formulario de solicitud](https://gobdigitalcl.freshdesk.com/support/tickets/new?tipo=requerimiento)
+
+**Motivo de la Solicitud:** Acceso al código
 
 **Asunto:**
 
@@ -119,8 +124,9 @@ Keycloak con ClaveÚnica.
 
 ## Seguridad
 
-Si encuentras una vulnerabilidad, **no abras un issue público**. Sigue las instrucciones de
-[SECURITY.md](SECURITY.md).
+Si encuentras una vulnerabilidad, **no abras un issue público ni un ticket en la mesa de ayuda**.
+Escribe a [ciberseguridad@digital.gob.cl](mailto:ciberseguridad@digital.gob.cl?subject=GestorDoc%3A%20Reporte%20de%20vulnerabilidad)
+siguiendo las instrucciones de [SECURITY.md](SECURITY.md).
 
 ## Licencia
 
