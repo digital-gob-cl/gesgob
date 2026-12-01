@@ -1,12 +1,12 @@
 # GestorDoc: Gestor Documental del Estado
 
 ![Estado: alfa experimental](https://img.shields.io/badge/estado-alfa%20experimental-orange)
-![Licencia: AGPL-3.0](https://img.shields.io/badge/licencia-AGPL--3.0-blue)
+![Licencia: AGPL-3.0-or-later](https://img.shields.io/badge/licencia-AGPL--3.0--or--later-blue)
 
 > [!WARNING]
 > **Versión alfa experimental.** GestorDoc está en desarrollo activo y se publica para un piloto.
 > Puede contener errores, funcionalidades incompletas y cambios incompatibles entre versiones, sin
-> aviso previo. Se entrega **"tal cual", sin garantía de ningún tipo**, explícita o implícita
+> aviso previo. Se entrega **"tal cual", sin garantías, en la medida en que la ley lo permita**
 > (ver [Aviso de responsabilidad](#aviso-de-responsabilidad)).
 
 GestorDoc es un Sistema de Gestión Documental Electrónica (SGDE) de código abierto para los
@@ -28,6 +28,15 @@ con tu correo institucional. Completa el formulario así:
 | Tipo de Ticket | **Solicitud o Requerimiento** |
 | Asunto | Copia el recuadro **Asunto** de la solicitud que corresponda |
 | Descripción | Copia el recuadro **Descripción** y completa los datos (máximo 350 caracteres) |
+
+> [!NOTE]
+> **Aviso de privacidad.** Los datos personales que ingreses (nombre, cargo, RUT, correo
+> institucional y usuario de GitHub) los trata la Subsecretaría de Hacienda, a través de la
+> Secretaría de Gobierno Digital, solo para evaluar y gestionar tu solicitud y para contactarte
+> durante el piloto. No se usan para otros fines ni se comunican a terceros, salvo obligación
+> legal. Puedes ejercer los derechos que te reconoce la
+> [Ley 19.628 sobre Protección de la Vida Privada](https://www.bcn.cl/leychile/navegar?idNorma=141599)
+> por la misma mesa de ayuda.
 
 ### 1. Sumarse al piloto
 
@@ -52,7 +61,13 @@ Necesidad o uso previsto:
 
 ### 2. Acceder al código durante el piloto
 
-Durante el piloto el código fuente se comparte **a pedido**. Responderemos tu solicitud en un
+Durante el piloto el código fuente se comparte **a pedido**. Este acceso controlado es
+**transitorio**: aplica solo mientras dure el piloto, para acompañar a las instituciones que
+participan, y la intención es publicar el código abiertamente cuando termine. No restringe la
+licencia: quien recibe el código lo recibe bajo la AGPL y puede ejercer todos los derechos que
+esta otorga, incluido redistribuirlo.
+
+Responderemos tu solicitud en un
 plazo máximo de **3 días hábiles** desde que ingreses el ticket. Si la aprobamos, agregaremos tu
 cuenta de GitHub con acceso de lectura al repositorio del código. GitHub te enviará una invitación
 por correo: acéptala dentro de 7 días, porque después vence.
@@ -103,12 +118,22 @@ cada institución tenga que desarrollar o licenciar su propio gestor documental:
 | Aspecto | Estado |
 |---|---|
 | Madurez | Alfa experimental, en piloto |
-| Código fuente | Acceso a pedido durante el piloto |
+| Código fuente | Acceso a pedido, transitorio mientras dure el piloto |
 | Estabilidad de APIs y modelo de datos | Puede cambiar sin aviso |
 | Soporte | Solo dentro del piloto |
 
 **Stack:** Java 21 y Spring Boot (microservicios con Spring Cloud Gateway), Angular, PostgreSQL y
 Keycloak con ClaveÚnica.
+
+## Retorno de mejoras
+
+Si tu institución corrige errores o agrega funcionalidades a GestorDoc, te pedimos devolver esas
+mejoras al proyecto, para que las aprovechen los demás órganos del Estado y no se multipliquen
+versiones incompatibles. Durante el piloto, avísanos por la
+[mesa de ayuda de Gobierno Digital](https://gobdigitalcl.freshdesk.com/support/tickets/new?tipo=requerimiento)
+con el asunto `GestorDoc: Retorno de mejoras` y coordinaremos cómo incorporarlas.
+
+Las mejoras se incorporan bajo la misma licencia del proyecto (AGPL-3.0-or-later).
 
 ## Aviso de responsabilidad
 
@@ -117,10 +142,12 @@ Keycloak con ClaveÚnica.
   la disponibilidad, integridad o confidencialidad de la información.
 - Las funcionalidades, APIs, el modelo de datos y la documentación **pueden cambiar o eliminarse**
   sin aviso previo y sin una ruta de migración garantizada.
-- El software se entrega **"tal cual" (AS IS), sin garantía de ningún tipo**, incluidas las
-  garantías de comerciabilidad o idoneidad para un propósito particular. Ni la Secretaría de
-  Gobierno Digital ni los autores responden por daños derivados de su uso, según las secciones 15
-  y 16 de la [licencia AGPL-3.0](LICENSE).
+- El software se entrega **"tal cual" (AS IS)**. En la medida en que la ley aplicable lo permita,
+  se entrega sin garantías, incluidas las de comerciabilidad o idoneidad para un propósito
+  particular, y con las limitaciones de responsabilidad de las secciones 15 y 16 de la
+  [licencia AGPL](LICENSE).
+- Este aviso no excluye ni limita la responsabilidad que la ley chilena impone a los órganos de
+  la Administración del Estado y que no puede renunciarse.
 - Cada institución que lo use es responsable de evaluar si es adecuado para su caso, de cómo lo
   configura y opera, y de respaldar su información.
 
@@ -132,15 +159,18 @@ siguiendo las instrucciones de [SECURITY.md](SECURITY.md).
 
 ## Licencia
 
-Copyright (C) 2026 Secretaría de Gobierno Digital, Ministerio de Hacienda, Gobierno de Chile.
+Copyright (C) 2026 Subsecretaría de Hacienda (Secretaría y Administración General del Ministerio
+de Hacienda), Gobierno de Chile.
 
 GestorDoc es software libre, distribuido bajo la
-[GNU Affero General Public License v3.0](LICENSE) (AGPL-3.0). Puedes usarlo, estudiarlo,
-modificarlo y redistribuirlo bajo sus términos. Si modificas GestorDoc y lo ofreces a otras
+[GNU Affero General Public License](LICENSE), versión 3 o, a tu elección, cualquier versión
+posterior (`AGPL-3.0-or-later`). Puedes usarlo, estudiarlo, modificarlo y redistribuirlo bajo sus
+términos. Si modificas GestorDoc y lo ofreces a otras
 personas a través de una red (por ejemplo, como servicio web), debes poner a su disposición el
 código fuente de tu versión modificada (sección 13 de la licencia).
 
 ## Créditos
 
-GestorDoc fue desarrollado por [Newtenberg](https://www.newtenberg.com) mediante licitación
-pública de la Secretaría de Gobierno Digital.
+GestorDoc fue desarrollado por [Newtenberg](https://www.newtenberg.com) para la Secretaría de
+Gobierno Digital, contratado por la Subsecretaría de Hacienda mediante una Gran Compra de convenio
+marco (Resolución Exenta N° 433 de 2026).

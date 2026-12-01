@@ -50,6 +50,9 @@ Severidad estimada (baja, media, alta o crítica):
 ¿Deseas aparecer en los agradecimientos? (sí/no, y con qué nombre):
 ```
 
+Los datos de contacto que incluyas se usan solo para gestionar tu reporte y, si lo autorizas,
+para los agradecimientos.
+
 ## Qué puedes esperar
 
 - Confirmaremos la recepción de tu reporte.
