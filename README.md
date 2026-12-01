@@ -27,7 +27,7 @@ con tu correo institucional. Completa el formulario así:
 | Motivo de la Solicitud | **Sumarse al piloto** o **Acceso al código**, según tu solicitud |
 | Tipo de Ticket | **Solicitud o Requerimiento** |
 | Asunto | Copia el recuadro **Asunto** de la solicitud que corresponda |
-| Descripción | Copia el recuadro **Descripción** y completa los datos (máximo 350 caracteres) |
+| Descripción | Copia el recuadro **Descripción** y completa los datos (máximo 250 caracteres en total, así que sé breve) |
 
 > [!NOTE]
 > **Aviso de privacidad.** Los datos personales que ingreses (nombre, cargo, RUT, correo
@@ -53,10 +53,9 @@ GestorDoc: Sumarse al piloto
 **Descripción:**
 
 ```text
-Solicito sumar a mi institución al piloto de GestorDoc.
 Nombre y cargo:
 Institución:
-Necesidad o uso previsto:
+Uso previsto:
 ```
 
 ### 2. Acceder al código durante el piloto
@@ -85,10 +84,9 @@ GestorDoc: Acceso al código del piloto
 **Descripción:**
 
 ```text
-Solicito acceso de lectura al código de GestorDoc durante el piloto.
 Nombre y cargo:
 Institución:
-Usuario de GitHub:
+GitHub:
 Uso previsto:
 ```
 
