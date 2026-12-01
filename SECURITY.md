@@ -1,6 +1,6 @@
 # Política de seguridad
 
-GestorDoc es una **versión alfa experimental**: todavía no ha pasado por auditorías de seguridad
+GesGob es una **versión alfa experimental**: todavía no ha pasado por auditorías de seguridad
 completas. Agradecemos los reportes responsables.
 
 ## Versiones con soporte
@@ -14,19 +14,19 @@ completas. Agradecemos los reportes responsables.
 **No reportes vulnerabilidades en issues, pull requests, discusiones públicas ni en tickets de la
 mesa de ayuda.**
 
-Escribe a **[ciberseguridad@digital.gob.cl](mailto:ciberseguridad@digital.gob.cl?subject=GestorDoc%3A%20Reporte%20de%20vulnerabilidad)** con el asunto
+Escribe a **[ciberseguridad@digital.gob.cl](mailto:ciberseguridad@digital.gob.cl?subject=GesGob%3A%20Reporte%20de%20vulnerabilidad)** con el asunto
 indicado abajo. Copia la plantilla en el cuerpo del correo y complétala.
 
 **Asunto:**
 
 ```text
-GestorDoc: Reporte de vulnerabilidad
+GesGob: Reporte de vulnerabilidad
 ```
 
 **Cuerpo del correo:**
 
 ```text
-Reporte de vulnerabilidad en GestorDoc
+Reporte de vulnerabilidad en GesGob
 
 Nombre y contacto:
 Institución u organización (opcional):

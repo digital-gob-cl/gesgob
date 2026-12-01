@@ -1,15 +1,15 @@
-# GestorDoc: Gestor Documental del Estado
+# GesGob: Gestor Documental del Estado
 
 ![Estado: alfa experimental](https://img.shields.io/badge/estado-alfa%20experimental-orange)
 ![Licencia: AGPL-3.0-or-later](https://img.shields.io/badge/licencia-AGPL--3.0--or--later-blue)
 
 > [!WARNING]
-> **Versión alfa experimental.** GestorDoc está en desarrollo activo y se publica para un piloto.
+> **Versión alfa experimental.** GesGob está en desarrollo activo y se publica para un piloto.
 > Puede contener errores, funcionalidades incompletas y cambios incompatibles entre versiones, sin
 > aviso previo. Se entrega **"tal cual", sin garantías, en la medida en que la ley lo permita**
 > (ver [Aviso de responsabilidad](#aviso-de-responsabilidad)).
 
-GestorDoc es un Sistema de Gestión Documental Electrónica (SGDE) de código abierto para los
+GesGob es un Sistema de Gestión Documental Electrónica (SGDE) de código abierto para los
 órganos de la Administración del Estado de Chile. Lo impulsa la Secretaría de Gobierno Digital.
 
 ## Participa en el piloto
@@ -23,7 +23,7 @@ con tu correo institucional. Completa el formulario así:
 | Correo de Solicitante | Tu correo institucional |
 | Rut de Solicitante | Tu RUT |
 | Tipo de Institución | El que corresponda a tu institución |
-| Producto/Plataforma | **GestorDoc** |
+| Producto/Plataforma | **GesGob** |
 | Motivo de la Solicitud | **Sumarse al piloto** o **Acceso al código**, según tu solicitud |
 | Tipo de Ticket | **Solicitud o Requerimiento** |
 | Asunto | Copia el recuadro **Asunto** de la solicitud que corresponda |
@@ -47,7 +47,7 @@ con tu correo institucional. Completa el formulario así:
 **Asunto:**
 
 ```text
-GestorDoc: Sumarse al piloto
+GesGob: Sumarse al piloto
 ```
 
 **Descripción:**
@@ -78,7 +78,7 @@ por correo: acéptala dentro de 7 días, porque después vence.
 **Asunto:**
 
 ```text
-GestorDoc: Acceso al código del piloto
+GesGob: Acceso al código del piloto
 ```
 
 **Descripción:**
@@ -98,7 +98,7 @@ exige que los procedimientos administrativos se lleven en expedientes electróni
 [Guía Técnica de Documentos y Expedientes Electrónicos](https://wikiguias.digital.gob.cl/guias/guia-tecnica-documentosyexpedientes)
 define cómo hacerlo.
 
-GestorDoc busca darle al Estado una base común y reutilizable para cumplir esa guía, sin que
+GesGob busca darle al Estado una base común y reutilizable para cumplir esa guía, sin que
 cada institución tenga que desarrollar o licenciar su propio gestor documental:
 
 - **Expedientes y documentos electrónicos**: creación, incorporación de documentos, metadatos y
@@ -125,17 +125,17 @@ Keycloak con ClaveÚnica.
 
 ## Retorno de mejoras
 
-Si tu institución corrige errores o agrega funcionalidades a GestorDoc, te pedimos devolver esas
+Si tu institución corrige errores o agrega funcionalidades a GesGob, te pedimos devolver esas
 mejoras al proyecto, para que las aprovechen los demás órganos del Estado y no se multipliquen
 versiones incompatibles. Durante el piloto, avísanos por la
 [mesa de ayuda de Gobierno Digital](https://gobdigitalcl.freshdesk.com/support/tickets/new?tipo=requerimiento)
-con el asunto `GestorDoc: Retorno de mejoras` y coordinaremos cómo incorporarlas.
+con el asunto `GesGob: Retorno de mejoras` y coordinaremos cómo incorporarlas.
 
 Las mejoras se incorporan bajo la misma licencia del proyecto (AGPL-3.0-or-later).
 
 ## Aviso de responsabilidad
 
-- GestorDoc es una **versión alfa experimental**. No ha pasado por un proceso completo de
+- GesGob es una **versión alfa experimental**. No ha pasado por un proceso completo de
   aseguramiento de calidad ni por auditorías de seguridad, y **puede tener errores** que afecten
   la disponibilidad, integridad o confidencialidad de la información.
 - Las funcionalidades, APIs, el modelo de datos y la documentación **pueden cambiar o eliminarse**
@@ -152,7 +152,7 @@ Las mejoras se incorporan bajo la misma licencia del proyecto (AGPL-3.0-or-later
 ## Seguridad
 
 Si encuentras una vulnerabilidad, **no abras un issue público ni un ticket en la mesa de ayuda**.
-Escribe a [ciberseguridad@digital.gob.cl](mailto:ciberseguridad@digital.gob.cl?subject=GestorDoc%3A%20Reporte%20de%20vulnerabilidad)
+Escribe a [ciberseguridad@digital.gob.cl](mailto:ciberseguridad@digital.gob.cl?subject=GesGob%3A%20Reporte%20de%20vulnerabilidad)
 siguiendo las instrucciones de [SECURITY.md](SECURITY.md).
 
 ## Licencia
@@ -160,15 +160,15 @@ siguiendo las instrucciones de [SECURITY.md](SECURITY.md).
 Copyright (C) 2026 Subsecretaría de Hacienda (Secretaría y Administración General del Ministerio
 de Hacienda), Gobierno de Chile.
 
-GestorDoc es software libre, distribuido bajo la
+GesGob es software libre, distribuido bajo la
 [GNU Affero General Public License](LICENSE), versión 3 o, a tu elección, cualquier versión
 posterior (`AGPL-3.0-or-later`). Puedes usarlo, estudiarlo, modificarlo y redistribuirlo bajo sus
-términos. Si modificas GestorDoc y lo ofreces a otras
+términos. Si modificas GesGob y lo ofreces a otras
 personas a través de una red (por ejemplo, como servicio web), debes poner a su disposición el
 código fuente de tu versión modificada (sección 13 de la licencia).
 
 ## Créditos
 
-GestorDoc fue desarrollado por [Newtenberg](https://www.newtenberg.com) para la Secretaría de
+GesGob fue desarrollado por [Newtenberg](https://www.newtenberg.com) para la Secretaría de
 Gobierno Digital, contratado por la Subsecretaría de Hacienda mediante una Gran Compra de convenio
 marco (Resolución Exenta N° 433 de 2026).
