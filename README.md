@@ -4,7 +4,7 @@
 ![Licencia: AGPL-3.0-or-later](https://img.shields.io/badge/licencia-AGPL--3.0--or--later-blue)
 
 > [!WARNING]
-> **Versión alfa experimental.** GesGob está en desarrollo activo y se publica para un piloto.
+> **Versión alfa experimental.** GesGob está en desarrollo activo.
 > Puede contener errores, funcionalidades incompletas y cambios incompatibles entre versiones, sin
 > aviso previo. Se entrega **"tal cual", sin garantías, en la medida en que la ley lo permita**
 > (ver [Aviso de responsabilidad](#aviso-de-responsabilidad)).
@@ -12,9 +12,9 @@
 GesGob es un Sistema de Gestión Documental Electrónica (SGDE) de código abierto para los
 órganos de la Administración del Estado de Chile. Lo impulsa la Secretaría de Gobierno Digital.
 
-## Participa en el piloto
+## Participa en la alfa experimental
 
-El piloto está dirigido a **instituciones públicas**. Ambas solicitudes se hacen en la
+La alfa experimental está dirigida a **instituciones públicas**. Ambas solicitudes se hacen en la
 [mesa de ayuda de Gobierno Digital](https://gobdigitalcl.freshdesk.com/support/tickets/new?tipo=requerimiento)
 con tu correo institucional. Completa el formulario así:
 
@@ -24,7 +24,7 @@ con tu correo institucional. Completa el formulario así:
 | Rut de Solicitante | Tu RUT |
 | Tipo de Institución | El que corresponda a tu institución |
 | Producto/Plataforma | **GesGob** |
-| Motivo de la Solicitud | **Sumarse al piloto** o **Acceso al código**, según tu solicitud |
+| Motivo de la Solicitud | **Acceso a plataforma alfa experimental** o **Acceso al código**, según tu solicitud |
 | Tipo de Ticket | **Solicitud o Requerimiento** |
 | Asunto | Copia el recuadro **Asunto** de la solicitud que corresponda |
 | Descripción | Copia el recuadro **Descripción** y completa los datos (máximo 250 caracteres en total, así que sé breve) |
@@ -33,21 +33,21 @@ con tu correo institucional. Completa el formulario así:
 > **Aviso de privacidad.** Los datos personales que ingreses (nombre, cargo, RUT, correo
 > institucional y usuario de GitHub) los trata la Subsecretaría de Hacienda, a través de la
 > Secretaría de Gobierno Digital, solo para evaluar y gestionar tu solicitud y para contactarte
-> durante el piloto. No se usan para otros fines ni se comunican a terceros, salvo obligación
-> legal. Puedes ejercer los derechos que te reconoce la
+> durante la alfa experimental. No se usan para otros fines ni se comunican a terceros, salvo
+> obligación legal. Puedes ejercer los derechos que te reconoce la
 > [Ley 19.628 sobre Protección de la Vida Privada](https://www.bcn.cl/leychile/navegar?idNorma=141599)
 > por la misma mesa de ayuda.
 
-### 1. Sumarse al piloto
+### 1. Acceder a la plataforma alfa experimental
 
 [Abrir el formulario de solicitud](https://gobdigitalcl.freshdesk.com/support/tickets/new?tipo=requerimiento)
 
-**Motivo de la Solicitud:** Sumarse al piloto
+**Motivo de la Solicitud:** Acceso a plataforma alfa experimental
 
 **Asunto:**
 
 ```text
-GesGob: Sumarse al piloto
+GesGob: Acceso a plataforma alfa experimental
 ```
 
 **Descripción:**
@@ -58,13 +58,13 @@ Institución:
 Uso previsto:
 ```
 
-### 2. Acceder al código durante el piloto
+### 2. Acceder al código durante la alfa experimental
 
-Durante el piloto el código fuente se comparte **a pedido**. Este acceso controlado es
-**transitorio**: aplica solo mientras dure el piloto, para acompañar a las instituciones que
-participan, y la intención es publicar el código abiertamente cuando termine. No restringe la
-licencia: quien recibe el código lo recibe bajo la AGPL y puede ejercer todos los derechos que
-esta otorga, incluido redistribuirlo.
+Durante la alfa experimental el código fuente se comparte **a pedido**. Este acceso controlado
+es **transitorio**: aplica solo mientras dure la alfa experimental, para acompañar a las
+instituciones que participan, y la intención es publicar el código abiertamente cuando termine.
+No restringe la licencia: quien recibe el código lo recibe bajo la AGPL y puede ejercer todos los
+derechos que esta otorga, incluido redistribuirlo.
 
 Responderemos tu solicitud en un
 plazo máximo de **3 días hábiles** desde que ingreses el ticket. Si la aprobamos, agregaremos tu
@@ -78,7 +78,7 @@ por correo: acéptala dentro de 7 días, porque después vence.
 **Asunto:**
 
 ```text
-GesGob: Acceso al código del piloto
+GesGob: Acceso al código
 ```
 
 **Descripción:**
@@ -115,10 +115,10 @@ cada institución tenga que desarrollar o licenciar su propio gestor documental:
 
 | Aspecto | Estado |
 |---|---|
-| Madurez | Alfa experimental, en piloto |
-| Código fuente | Acceso a pedido, transitorio mientras dure el piloto |
+| Madurez | Alfa experimental |
+| Código fuente | Acceso a pedido, transitorio mientras dure la alfa experimental |
 | Estabilidad de APIs y modelo de datos | Puede cambiar sin aviso |
-| Soporte | Solo dentro del piloto |
+| Soporte | Solo dentro de la alfa experimental |
 
 **Stack:** Java 21 y Spring Boot (microservicios con Spring Cloud Gateway), Angular, PostgreSQL y
 Keycloak con ClaveÚnica.
@@ -127,7 +127,7 @@ Keycloak con ClaveÚnica.
 
 Si tu institución corrige errores o agrega funcionalidades a GesGob, te pedimos devolver esas
 mejoras al proyecto, para que las aprovechen los demás órganos del Estado y no se multipliquen
-versiones incompatibles. Durante el piloto, avísanos por la
+versiones incompatibles. Durante la alfa experimental, avísanos por la
 [mesa de ayuda de Gobierno Digital](https://gobdigitalcl.freshdesk.com/support/tickets/new?tipo=requerimiento)
 con el asunto `GesGob: Retorno de mejoras` y coordinaremos cómo incorporarlas.
 

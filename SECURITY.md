@@ -7,7 +7,7 @@ completas. Agradecemos los reportes responsables.
 
 | Versión | Soporte de seguridad |
 |---|---|
-| Alfa (piloto) | Sí, mientras dure el piloto |
+| Alfa experimental | Sí, mientras dure la alfa experimental |
 
 ## Cómo reportar una vulnerabilidad
 
