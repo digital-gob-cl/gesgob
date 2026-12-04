@@ -14,49 +14,13 @@ GesGob es un Sistema de Gestión Documental Electrónica (SGDE) de código abier
 
 ## Participa en la alfa experimental
 
-La alfa experimental está dirigida a **instituciones públicas**. Ambas solicitudes se hacen en la
-[mesa de ayuda de Gobierno Digital](https://gobdigitalcl.freshdesk.com/support/tickets/new?tipo=requerimiento)
-con tu correo institucional. Completa el formulario así:
+### 1. Probar la demo
 
-| Campo | Qué ingresar |
-|---|---|
-| Correo de Solicitante | Tu correo institucional |
-| Rut de Solicitante | Tu RUT |
-| Tipo de Institución | El que corresponda a tu institución |
-| Producto/Plataforma | **GesGob** |
-| Motivo de la Solicitud | **Acceso a plataforma alfa experimental** o **Acceso al código**, según tu solicitud |
-| Tipo de Ticket | **Solicitud o Requerimiento** |
-| Asunto | Copia el recuadro **Asunto** de la solicitud que corresponda |
-| Descripción | Copia el recuadro **Descripción** y completa los datos (máximo 250 caracteres en total, así que sé breve) |
+La demo de GesGob está disponible en un enlace directo, sin solicitud previa:
 
-> [!NOTE]
-> **Aviso de privacidad.** Los datos personales que ingreses (nombre, cargo, RUT, correo
-> institucional y usuario de GitHub) los trata la Subsecretaría de Hacienda, a través de la
-> Secretaría de Gobierno Digital, solo para evaluar y gestionar tu solicitud y para contactarte
-> durante la alfa experimental. No se usan para otros fines ni se comunican a terceros, salvo
-> obligación legal. Puedes ejercer los derechos que te reconoce la
-> [Ley 19.628 sobre Protección de la Vida Privada](https://www.bcn.cl/leychile/navegar?idNorma=141599)
-> por la misma mesa de ayuda.
+**[gesgob.demo.digital.gob.cl/gestor-expedientes](https://gesgob.demo.digital.gob.cl/gestor-expedientes/)**
 
-### 1. Acceder a la plataforma alfa experimental
-
-[Abrir el formulario de solicitud](https://gobdigitalcl.freshdesk.com/support/tickets/new?tipo=requerimiento)
-
-**Motivo de la Solicitud:** Acceso a plataforma alfa experimental
-
-**Asunto:**
-
-```text
-GesGob: Acceso a plataforma alfa experimental
-```
-
-**Descripción:**
-
-```text
-Nombre y cargo:
-Institución:
-Uso previsto:
-```
+Es un ambiente de demostración: no ingreses información real ni datos personales.
 
 ### 2. Acceder al código durante la alfa experimental
 
@@ -70,6 +34,30 @@ Responderemos tu solicitud en un
 plazo máximo de **3 días hábiles** desde que ingreses el ticket. Si la aprobamos, agregaremos tu
 cuenta de GitHub con acceso de lectura al repositorio del código. GitHub te enviará una invitación
 por correo: acéptala dentro de 7 días, porque después vence.
+
+La solicitud está dirigida a **instituciones públicas** y se hace en la
+[mesa de ayuda de Gobierno Digital](https://gobdigitalcl.freshdesk.com/support/tickets/new?tipo=requerimiento)
+con tu correo institucional. Completa el formulario así:
+
+| Campo | Qué ingresar |
+|---|---|
+| Correo de Solicitante | Tu correo institucional |
+| Rut de Solicitante | Tu RUT |
+| Tipo de Institución | El que corresponda a tu institución |
+| Producto/Plataforma | **GesGob** |
+| Motivo de la Solicitud | **Acceso al código** |
+| Tipo de Ticket | **Solicitud o Requerimiento** |
+| Asunto | Copia el recuadro **Asunto** de más abajo |
+| Descripción | Copia el recuadro **Descripción** de más abajo y completa los datos (máximo 250 caracteres en total, así que sé breve) |
+
+> [!NOTE]
+> **Aviso de privacidad.** Los datos personales que ingreses (nombre, cargo, RUT, correo
+> institucional y usuario de GitHub) los trata la Subsecretaría de Hacienda, a través de la
+> Secretaría de Gobierno Digital, solo para evaluar y gestionar tu solicitud y para contactarte
+> durante la alfa experimental. No se usan para otros fines ni se comunican a terceros, salvo
+> obligación legal. Puedes ejercer los derechos que te reconoce la
+> [Ley 19.628 sobre Protección de la Vida Privada](https://www.bcn.cl/leychile/navegar?idNorma=141599)
+> por la misma mesa de ayuda.
 
 [Abrir el formulario de solicitud](https://gobdigitalcl.freshdesk.com/support/tickets/new?tipo=requerimiento)
 
@@ -116,6 +104,7 @@ cada institución tenga que desarrollar o licenciar su propio gestor documental:
 | Aspecto | Estado |
 |---|---|
 | Madurez | Alfa experimental |
+| Demo | [Enlace directo](https://gesgob.demo.digital.gob.cl/gestor-expedientes/), sin solicitud previa |
 | Código fuente | Acceso a pedido, transitorio mientras dure la alfa experimental |
 | Estabilidad de APIs y modelo de datos | Puede cambiar sin aviso |
 | Soporte | Solo dentro de la alfa experimental |
