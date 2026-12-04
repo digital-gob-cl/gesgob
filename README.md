@@ -20,7 +20,22 @@ La demo de GesGob está disponible en un enlace directo, sin solicitud previa:
 
 **[gesgob.demo.digital.gob.cl/gestor-expedientes](https://gesgob.demo.digital.gob.cl/gestor-expedientes/)**
 
-Es un ambiente de demostración: no ingreses información real ni datos personales.
+La demo usa el ambiente de pruebas (sandbox) de ClaveÚnica. Pulsa el botón **ClaveÚnica** e
+ingresa con uno de estos usuarios de prueba. Todos usan la clave `testing`:
+
+| RUN | Clave | Usuario de prueba | Qué puedes probar |
+|---|---|---|---|
+| `99.999.999-9` | `testing` | Ciudadano | Ventanilla Ciudadana: iniciar un trámite, seguirlo, aportar antecedentes y descargar la respuesta |
+| `55.555.555-5` | `testing` | Juan Abogado (rol abogado) | Redactar y revisar documentos, dar visto bueno |
+| `88.888.888-8` | `testing` | Carmen Directora (rol director) | Firmar documentos con FirmaGob |
+| `44.444.444-4` | `testing` | Gestor Admin (administrador) | Configurar procedimientos, ciclos de vida y Flujo Libre |
+
+Para recorrer un trámite completo, sigue la
+**[Guía rápida de la demo](docs/guia-rapida-gesgob.pdf)** (PDF, 4 páginas).
+
+Es un ambiente de demostración: no ingreses información real ni datos personales. Los usuarios
+de prueba son compartidos, así que otras personas ven y pueden modificar lo que hagas. La firma
+se hace contra el sandbox de FirmaGob y ningún documento se envía a ambientes en producción.
 
 ### 2. Acceder al código durante la alfa experimental
 
